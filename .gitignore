@@ -1,0 +1,8 @@
+node_modules
+dist
+.DS_Store
+*.local
+.env
+.env.*
+# Keep raw >100MB camera original local; optimized web MP4 in jill/ is used for production & Render
+jill/IMG_6082.MOV
